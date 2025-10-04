@@ -1,6 +1,5 @@
 {
-  "name": "@gooddollar/react-native-facetec",
-  "title": "React Native module that integrates FaceTec face verification API",
+  "name": "react-native-facetec",
   "version": "1.0.50",
   "description": "React Native module that integrates FaceTec face verification API",
   "main": "index.js",
@@ -15,31 +14,26 @@
     "LICENSE"
   ],
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "version": "auto-changelog -p && git add CHANGELOG.md"
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/GoodDollar/ReactNativeFaceTec.git",
-    "baseUrl": "https://github.com/GoodDollar/ReactNativeFaceTec"
+    "url": "git+https://github.com/randallkwong/ReactNativeFaceTec.git"
   },
-  "keywords": [
-    "react-native"
-  ],
   "author": {
-    "name": "Good Dollar",
-    "email": "builders@gooddollar.org"
+    "name": "Randall Wong"
   },
   "license": "MIT",
-  "licenseFilename": "LICENSE",
-  "readmeFilename": "README.md",
-  "devDependencies": {
-    "auto-changelog": "^2.2.1",
-    "react": "^16.14.0",
-    "react-native": "^0.61.5"
-  },
   "peerDependencies": {
-    "react": "^16.14.0",
-    "react-native": "^0.61.5"
+    "react": ">=18.0.0",
+    "react-native": ">=0.71.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": false
+    },
+    "react-native": {
+      "optional": false
+    }
   }
 }
